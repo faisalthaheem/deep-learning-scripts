@@ -10,5 +10,5 @@ Pillow==13.0.0
 protobuf==3.18.3
 object_detection==0.0.3
 pymssql==2.1.4
-scikit_learn==0.21.2
+scikit_learn==1.5.0
 tqdm==4.32.1
